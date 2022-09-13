@@ -44,3 +44,13 @@ Remember to reference those objects in MGR and StartArea/InitialSpawn.
 Buttons in the game are created automatically if the mod detects json files.   
 Weapon pools are not tied to the map, but if You want some default pools, place json files inside the zip folder of the mod.    
 (The same place where manifest.json, icon.png and Readme.md are stored)
+
+
+***
+
+### The Rest   
+- BufferWeaponsSpawnPos - It's a place where next weapon in line along 2 magazines will spawn. No need to move, it needs to lay somewhere where player will not see it.
+- MusicPlayer - You can customize the optional music here.
+- Pause - Move PauseLever object where You want pause point to be.
+- PlayerFollower - This object follows the player, position in the scene doesn't matter.   
+
